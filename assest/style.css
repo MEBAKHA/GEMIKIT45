@@ -1,0 +1,18 @@
+.card{
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgb(1, 255, 238);
+}
+
+img{
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgb(1, 255, 238);
+}
+
